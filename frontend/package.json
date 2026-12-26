@@ -20,7 +20,7 @@
     "@vitejs/plugin-react": "^6.1.2",
     "autoprefixer": "^10.6.1",
     "postcss": "^8.5.30",
-    "typescript": "^5.9.3",
+    "typescript": "^7.1.2",
     "vite": "^8.3.4"
   }
 }
